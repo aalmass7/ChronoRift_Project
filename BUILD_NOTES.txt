@@ -1,0 +1,17 @@
+ChronoRift Foundation Build
+
+This archive keeps the original libGDX project foundation:
+- core
+- lwjgl3
+- assets
+- Gradle wrapper
+- package com.chronorift.game
+
+The core Java source was syntax-checked in the container with Java 17 and libGDX stubs.
+Full Gradle build could not be executed in the container because there is no internet access for downloading Gradle/libGDX dependencies.
+On your PC, open the root folder in IntelliJ IDEA and let Gradle download dependencies.
+
+Run options:
+1 IntelliJ IDEA: open project root -> Gradle sync -> run Lwjgl3Launcher
+2 Terminal on Windows: gradlew.bat lwjgl3:run
+3 Build JAR: gradlew.bat lwjgl3:dist
